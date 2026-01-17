@@ -1,0 +1,338 @@
+/* Header */
+
+
+.header {
+    width: 100vw;
+    height: 55px;
+    position: relative;
+    top: 0;
+    left: 0;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: lightgrey;
+    z-index: 10;
+}
+
+.header-nav, .header-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+
+/* Dashboard */
+
+.Dashboard {
+    background: linear-gradient(grey, white);
+    color: white;
+    width: 100%;
+    height: 100%;
+    gap: 20px;
+    box-sizing: border-box;
+    display: flex;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.Dashboard > * {
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dark .Dashboard > * {
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dark .Dashboard {
+    background: linear-gradient(black, #2C2D2D);
+    color: #646cff;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Sidebar ale z Dashboard */
+
+.dashboard-sidebar {
+    background: #c8c8c8;
+    padding: 1rem 2rem;
+    width: 250px;
+    color: white;
+    flex-shrink: 0;   
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dark .dashboard-sidebar {
+    background: #2C2D2D;
+    color: #646cff;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dashboard-sidebar.closed {
+    width: auto;
+}
+
+#ikona {
+    transform: none;
+}
+
+.dark .dashboard-sidebar button {
+    background-color: #2C2D2D;
+    color: #646cff;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dashboard-sidebar p:hover {
+  background-color: #e8e8e8;
+  transform: translateX(4px);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border-radius: 8px;
+  
+}
+
+.dark .dashboard-sidebar p:hover {
+    background: black;
+    color: #535bf2;
+}
+
+.dashboard-sidebar button:hover {
+    background-color: #e8e8e8;
+    transform: translateX(4px);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border-radius: 8px;
+    
+}
+
+.dark .dashboard-sidebar button:hover {
+    background: black;
+    color: #535bf2;
+}
+
+.dashboard-sidebar p {
+    padding: 1rem 1rem;
+}
+
+.dashboard-sidebar h3{
+    cursor: default;
+}
+
+/* Sidebar */
+
+.sidebar-root.closed {
+    width: 60px;
+}
+.sidebar-root.closed p,
+.sidebar-root.closed h3 {
+    opacity: 0;
+    pointer-events: none;
+    height: 0;
+    overflow: hidden;
+    transform: translateX(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#sidebar-menuButton {
+    display: flex;
+    padding: 1rem 1rem;
+    background-color: #c8c8c8;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#sidebar-menuButton:hover {
+    background-color: #e8e8e8;
+    transform: translateX(4px);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.dark #sidebar-menuButton {
+    background: #2C2D2D;
+    color:#646cff;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dark #sidebar-menuButton:hover {
+    background: black;
+    color: #535bf2;
+}
+
+.sidebar-link {
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 1rem 1rem;
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+}
+
+.dark .sidebar-link {
+    color: #646cff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar-link:hover {
+    width: 100%;
+    color: white;
+    background-color: #e8e8e8;
+    transform: translateX(4px);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 1rem;
+
+}
+
+.dark .sidebar-link:hover {
+    background: black;
+    color: #535bf2;
+}
+  
+.sidebar-link.active {
+    background-color: #e8e8e8;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 1rem 1rem;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 4px rgba(129, 129, 129, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dark .sidebar-link.active {
+    background: black;
+    color: #646cff;
+    box-shadow: 0 0 0 0;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.sidebar-link.active:hover {
+    background-color: #e8e8e8;
+    transform: translateX(4px);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.dark .sidebar-link.active:hover {
+    background: black;
+    color: #535bf2
+}
+
+.sidebar-Darkmode {
+    all: unset;
+    padding: 1rem;
+    border-radius: 8px;
+    display: block;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* Dashboard main*/
+
+.dashboard-maincontent {
+    flex: 1;
+    color: white;
+    border-radius: 8px;
+    padding: 1rem;
+    flex-direction: column;
+}
+
+.dark .dashboard-maincontent {
+    color: #646cff;
+}
+
+.dash-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+#dash-workouts h3 {
+    display: flex;
+    align-items: center;
+}
+
+
+
+/* WorkoutChart */
+
+.chart-chart {
+    width: auto;
+  }
+   
+.chart-chart > * {
+    background: #c8c8c8;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dark .chart-chart > * {
+    background: #2C2D2D;
+    color: #646cff;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.chart-workoutList {
+    max-width: 600px;
+    width: auto;
+    margin: 16px 0 auto;
+    font-weight: 500;
+
+    text-decoration: inherit;
+    border-radius: 8px;
+}
+
+.chart-listRecord {
+    border: 0.1px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 8px;
+    width: 100%;
+    color: white;
+}
+
+.dark .chart-listRecord {
+    color: #646cff;
+}
+
+.chart-listRecord:hover {
+    border-color: grey;
+    color: white;
+    box-shadow: 0 0 0 1px lightgrey;
+    cursor: default;
+}
+
+.dark .chart-listRecord:hover {
+    border-color: #646cff;
+    color: #535bf2;
+    box-shadow: 0 0 0 1px #646cff;
+}
+
+/* Footer */
+
+.footer-root {
+    width: 100%;
+    height: 55px;
+    bottom: 0;
+    left: 0;
+    position: relative;
+    padding: 1rem 2rem;
+    display: flex;
+    z-index: 10;
+}
